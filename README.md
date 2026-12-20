@@ -15,7 +15,10 @@ app ni datos de nadie.
   pesos int8 con una escala por canal y solo en las multiplicaciones de matrices (MatMul). Ver `cuantizar_parakeet.py`.
 - Para qué: el int8 que se usaba antes (una sola escala por tensor) perdía mucha calidad en español. En nuestras
   pruebas, 8,2 % de palabras mal contra 24,0 %, con casi el mismo procesador.
-- Se usa con el decoder, el preprocesador y el vocabulario del export de istupakov, sin cambios.
+- Se usa con el decoder, el preprocesador y el vocabulario del export de istupakov, que están en la misma versión,
+  sin cambios: `decoder_joint-model.int8.onnx` (SHA-256 `eea7483ee3d1a30375daedc8ed83e3960c91b098812127a0d99d1c8977667a70`),
+  `nemo128.onnx` (`a9fde1486ebfcc08f328d75ad4610c67835fea58c73ba57e3209a6f6cf019e9f`) y `vocab.txt`
+  (`d58544679ea4bc6ac563d1f545eb7d474bd6cfa467f0a6e2c1dc1c7d37e3c35d`).
 
 SHA-256: `0c8443ccce3628be720a393ab3a17c181b64c78fd9f43db5358d453c00892610` (883.233.479 bytes).
 
