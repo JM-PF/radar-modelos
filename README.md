@@ -18,3 +18,27 @@ app ni datos de nadie.
 - Se usa con el decoder, el preprocesador y el vocabulario del export de istupakov, sin cambios.
 
 SHA-256: `0c8443ccce3628be720a393ab3a17c181b64c78fd9f43db5358d453c00892610` (883.233.479 bytes).
+
+## cohere-transcribe-2.0 (versión `cohere-transcribe-2.0-v1`)
+
+Cohere Transcribe 2.0 en GGUF para llama.cpp, la versión grande.
+
+- Modelo original: [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0), licencia
+  Apache 2.0 (texto en `LICENSE-APACHE-2.0.txt`). Partimos del GGUF de
+  [ggml-org/cohere-transcribe-2.0-GGUF](https://huggingface.co/ggml-org/cohere-transcribe-2.0-GGUF) (revisión
+  `85835b317ef5a84e574b0fc0bce3e9bb11880f84`).
+- `cohere-transcribe-2.0-Q8_0.gguf`: copia sin cambios del de ggml-org.
+  SHA-256 `b23eb2c2005438a5650886205076d1028e90c2a79c3cdd7f8ccb398ec9b5b477` (160.928.096 bytes).
+- `mmproj-cohere-transcribe-2.0-Q4_0.gguf`: **modificado por nosotros.** Es el encoder de audio, que ggml-org publica en
+  Q8_0, recomprimido a Q4_0 (ver `recuantizar.py`). En nuestras pruebas transcribe igual que el Q8_0 y pesa la mitad.
+  SHA-256 `404c6ec5744953d6014e5ef7beb19b172b64978c98d038b6bc76d47454f05079`.
+
+## cohere-transcribe-2.0-nano (versión `cohere-transcribe-2.0-nano-v1`)
+
+Copia sin cambios de [ggml-org/cohere-transcribe-2.0-nano-GGUF](https://huggingface.co/ggml-org/cohere-transcribe-2.0-nano-GGUF)
+(revisión `5f9f904d20e6f5184dbf8458400d4782dc272b58`), de
+[CohereLabs/cohere-transcribe-2.0-nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano), licencia Apache 2.0.
+Se guarda acá para que la app baje siempre el mismo archivo que se midió.
+
+- `cohere-transcribe-2.0-nano-Q8_0.gguf`: SHA-256 `27564359d217fecf66bbc587108004176dadd4d0bfd7b7bde99013da72caba03`.
+- `mmproj-cohere-transcribe-2.0-nano-Q8_0.gguf`: SHA-256 `d62d82cb2613505342c83d78e0fee9d4b63aaad858f7c6d71a899e1e1f94c569`.
