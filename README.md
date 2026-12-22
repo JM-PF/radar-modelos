@@ -45,3 +45,15 @@ Se guarda acá para que la app baje siempre el mismo archivo que se midió.
 
 - `cohere-transcribe-2.0-nano-Q8_0.gguf`: SHA-256 `27564359d217fecf66bbc587108004176dadd4d0bfd7b7bde99013da72caba03`.
 - `mmproj-cohere-transcribe-2.0-nano-Q8_0.gguf`: SHA-256 `d62d82cb2613505342c83d78e0fee9d4b63aaad858f7c6d71a899e1e1f94c569`.
+
+## voces-campplus (versión `voces-campplus-v1`)
+
+Copia sin cambios de CAM++, el modelo que distingue una voz de otra. Radar lo corre en la computadora de cada uno.
+
+- Modelo original: [iic/speech_campplus_sv_zh_en_16k-common_advanced](https://www.modelscope.cn/models/iic/speech_campplus_sv_zh_en_16k-common_advanced),
+  de [3D-Speaker](https://github.com/modelscope/3D-Speaker) (Alibaba), licencia Apache 2.0 (texto en `LICENSE-APACHE-2.0.txt`).
+- Partimos del ONNX que publica [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/releases/tag/speaker-recongition-models).
+- `3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx`: SHA-256
+  `53cab20ba8f2eb2f6e2d89ecc18e88ef3222169b61b4419cbc13666744a4574b` (28.281.165 bytes).
+
+Es solo el modelo: acá no hay voces ni huellas de nadie.
