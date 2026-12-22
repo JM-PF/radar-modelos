@@ -57,3 +57,15 @@ Copia sin cambios de CAM++, el modelo que distingue una voz de otra. Radar lo co
   `53cab20ba8f2eb2f6e2d89ecc18e88ef3222169b61b4419cbc13666744a4574b` (28.281.165 bytes).
 
 Es solo el modelo: acá no hay voces ni huellas de nadie.
+
+## cohere-transcribe-2.0-nano-onnx (versión `cohere-transcribe-2.0-nano-onnx-v1`)
+
+Copia sin cambios de [onnx-community/cohere-transcribe-2.0-nano-ONNX](https://huggingface.co/onnx-community/cohere-transcribe-2.0-nano-ONNX)
+(revisión `772ddbc4c50b683b944afd58dc48e1bbc9040797`), de Cohere Transcribe 2.0 nano, licencia Apache 2.0 (texto en
+`LICENSE-APACHE-2.0.txt`). Es la versión que usa Radar en Windows. En el original, los archivos `.onnx` están en la carpeta `onnx/`.
+
+- `tokenizer.json`: SHA-256 `e1d0e811976d86979b8d4320d26b52c626b45588b1d9bb39846613bdb054fee5`.
+- `encoder_model_q4.onnx`: SHA-256 `785079b9d128be0c60875457f9d532d54a3877f9872a508618951c5806341030`.
+- `encoder_model_q4.onnx_data`: SHA-256 `455bd3e0856f847048a851f46bdbd1ae1b4e270ba2b1f0e9268bfc94a5e4cfaa`.
+- `decoder_model_merged_q4.onnx`: SHA-256 `4cfefda868de8c21a6dc61f1b02866fa9a6a2a6adc665f3fa2ed7d7d4aae2a87`.
+- `decoder_model_merged_q4.onnx_data`: SHA-256 `f16753ba8f7be5743b85430768d2f956aee6cf88bd16ca858e2234488a385a67`.
